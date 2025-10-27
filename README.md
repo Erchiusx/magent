@@ -72,7 +72,7 @@ simply slice the ${variable} into this prompt!
 
 use 4 backticks for addons
 
-```JavaScript
+~~~JavaScript
 ask`Here is an example using the shell addon
 ````shell
 ls
@@ -80,7 +80,7 @@ ls
 will send the output of ``ls`` to the agent
 `()
     .then( ({content}) => console.log( content ) )
-```
+~~~
 
 ## TODO
 + Implement more addons
